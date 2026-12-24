@@ -1,0 +1,7 @@
+.env
+
+/venv
+
+chatFRN.py
+test.py
+chat_test.py
